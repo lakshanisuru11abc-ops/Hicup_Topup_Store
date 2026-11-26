@@ -91,7 +91,39 @@ background:#111;
 <div class="diamond">💎 520 Diamonds - Rs.1250</div>
 <div class="diamond">💎 1060 Diamonds - Rs.2450</div>
 
+</div><div class="card">
+
+<h2>🛒 Place Your Order</h2>
+
+<input id="uid" placeholder="Enter Free Fire UID">
+
+<br><br>
+
+<select id="pack">
+<option>100 Diamonds - Rs.250</option>
+<option>310 Diamonds - Rs.750</option>
+<option>520 Diamonds - Rs.1250</option>
+<option>1060 Diamonds - Rs.2450</option>
+</select>
+
+<br><br>
+
+<button onclick="order()">Order via WhatsApp</button>
+
 </div>
+
+<script>
+function order(){
+
+let uid = document.getElementById("uid").value;
+let pack = document.getElementById("pack").value;
+
+let msg = "Hicup Topup Store Order%0A%0AUID: " + uid + "%0APackage: " + pack;
+
+window.open("https://wa.me/94769659896?text=" + msg);
+
+}
+</script>
 
 <div class="info">
 <h3>Payment Details</h3>
